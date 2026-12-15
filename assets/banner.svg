@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Weikang Kong — AI4Science, Multimodal Protein Design, Scientific Evaluation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10252f"/>
+      <stop offset=".62" stop-color="#173f45"/>
+      <stop offset="1" stop-color="#0b5a55"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="88%" cy="30%" r="48%">
+      <stop offset="0" stop-color="#5ec8ad" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#5ec8ad" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .eyebrow{font:600 14px -apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif;letter-spacing:3px;fill:#8fd8c6}
+      .title{font:700 70px Georgia,'Times New Roman',serif;letter-spacing:-2.4px;fill:#fffefa}
+      .name-cn{font:500 25px 'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif;fill:#d9ede5}
+      .sub{font:500 17px -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;fill:#bfd6d7}
+      .tag{font:500 12px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.5px;fill:#c0e9db}
+      .rule{stroke:#a8d5c7;stroke-opacity:.22;stroke-width:1}
+    </style>
+  </defs>
+  <rect width="1280" height="320" rx="0" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#glow)"/>
+  <g opacity=".12" stroke="#b9e7da" stroke-width="1">
+    <path d="M0 80h1280M0 160h1280M0 240h1280M160 0v320M480 0v320M800 0v320M1120 0v320"/>
+  </g>
+  <g transform="translate(80 63)">
+    <text class="eyebrow" x="0" y="0">AI4SCIENCE · MULTIMODAL PROTEIN DESIGN</text>
+    <text class="title" x="-3" y="77">Weikang Kong</text>
+    <text class="name-cn" x="2" y="115">孔维康</text>
+    <line class="rule" x1="2" y1="139" x2="600" y2="139"/>
+    <text class="sub" x="2" y="169">Pathogen Biology Direct PhD · Peking Union Medical College × Changping Laboratory</text>
+    <text class="tag" x="2" y="206">RECEPTOR DISCOVERY   /   PROTEIN DESIGN   /   SCIENTIFIC EVALUATION</text>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="1048" cy="156" r="110" stroke="#7bd0ba" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="3 8"/>
+    <circle cx="1048" cy="156" r="153" stroke="#7bd0ba" stroke-opacity=".13" stroke-width="1.5"/>
+    <path d="M935 189c-22-65 35-118 91-107 48 10 25 83 84 74 34-5 49 31 78 22" stroke="#c7e5db" stroke-opacity=".72" stroke-width="6"/>
+    <path d="M913 118c53 17 66 82 121 91 34 5 75-57 123-23 29 21 38 68 87 76" stroke="#70c6ac" stroke-opacity=".82" stroke-width="5"/>
+    <path d="M984 73c14 50-13 68 19 108 35 43 28 46 72 88" stroke="#e4b17d" stroke-opacity=".8" stroke-width="4"/>
+    <g fill="#10252f" stroke-width="4">
+      <circle cx="946" cy="113" r="9" stroke="#e4b17d"/>
+      <circle cx="1030" cy="122" r="10" stroke="#8fd8c6"/>
+      <circle cx="1110" cy="164" r="8" stroke="#e4b17d"/>
+      <circle cx="1005" cy="211" r="10" stroke="#8fd8c6"/>
+      <circle cx="1223" cy="237" r="7" stroke="#8fd8c6"/>
+    </g>
+    <g fill="#d6efe5">
+      <circle cx="946" cy="113" r="3"/><circle cx="1030" cy="122" r="3"/><circle cx="1110" cy="164" r="3"/><circle cx="1005" cy="211" r="3"/><circle cx="1223" cy="237" r="3"/>
+    </g>
+  </g>
+  <g fill="#9bdac9" opacity=".75">
+    <circle cx="711" cy="59" r="2.5"/><circle cx="691" cy="226" r="2.5"/><circle cx="738" cy="269" r="1.8"/><circle cx="1194" cy="74" r="2.5"/><circle cx="1230" cy="105" r="2"/><circle cx="1173" cy="268" r="2"/>
+  </g>
+</svg>
