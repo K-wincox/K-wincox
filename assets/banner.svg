@@ -1,4 +1,4 @@
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Weikang Kong — AI4Bio, multimodal protein design, scientific evaluation and 22 projects">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Weikang Kong — AI for Biology, multimodal protein design and scientific evaluation">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#10252f"/>
@@ -29,7 +29,7 @@
     <text class="name-cn" x="2" y="115">孔维康</text>
     <line class="rule" x1="2" y1="139" x2="600" y2="139"/>
     <text class="sub" x="2" y="169">Pathogen Biology Direct PhD · Peking Union Medical College × Changping Laboratory</text>
-    <text class="tag" x="2" y="206">22 PROJECTS   /   AI4BIO   /   SCIENTIFIC EVAL   /   RESEARCH AGENTS</text>
+    <text class="tag" x="2" y="206">AI FOR BIOLOGY   /   PROTEIN DESIGN   /   SCIENTIFIC EVALUATION</text>
   </g>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="1048" cy="156" r="110" stroke="#7bd0ba" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="3 8"/>
