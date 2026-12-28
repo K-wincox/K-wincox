@@ -12,7 +12,8 @@
 
 <p align="center">
   <a href="https://k-wincox.github.io/"><img src="https://img.shields.io/badge/Website-k--wincox.github.io-087366?style=flat-square&logo=Google-Chrome&logoColor=white" alt="Personal website"></a>
-  <a href="https://k-wincox.github.io/paper-evidence/"><img src="https://img.shields.io/badge/Live%20demo-Paper%20Evidence-26394F?style=flat-square&logo=Read-the-Docs&logoColor=white" alt="Paper Evidence demo"></a>
+  <a href="https://github.com/K-wincox/PaperEvidence"><img src="https://img.shields.io/badge/Project-Paper%20Evidence-26394F?style=flat-square&logo=GitHub&logoColor=white" alt="Paper Evidence repository"></a>
+  <a href="https://k-wincox.github.io/paper-evidence/"><img src="https://img.shields.io/badge/Live%20demo-Paper%20Evidence-087366?style=flat-square&logo=Read-the-Docs&logoColor=white" alt="Paper Evidence live demo"></a>
   <a href="https://github.com/K-wincox/LabBuddy"><img src="https://img.shields.io/badge/Open%20source-LabBuddy-D77842?style=flat-square&logo=Flutter&logoColor=white" alt="LabBuddy"></a>
 </p>
 
@@ -20,30 +21,50 @@
 
 ## About
 
-I work at the intersection of **wet-lab biology, multimodal protein modeling, and scientific evaluation**. My research focuses on **unknown pathogen receptor discovery** and **multimodal protein design**, with a recurring interest in how biological evidence can be represented, checked, and turned into reproducible workflows.
+I work at the intersection of **wet-lab biology, multimodal protein modeling, and scientific evaluation**. My research focuses on **unknown pathogen receptor discovery** and **multimodal protein design**.
 
-Some research projects are kept private while they are in progress. The public demos and tools below are the parts that are ready to share.
+I like turning messy research steps into small, evidence-first systems: tools that keep provenance visible, benchmarks that separate retrieval from evidence judgment, and workflows that make the next analysis easier to reproduce. Unpublished research stays private while it is in progress; the projects below are public-safe tools, demos, and engineering overviews.
 
-## Public work
+## Public research projects
 
-| Project | What it is | Explore |
-| --- | --- | --- |
-| **Paper Evidence** | Interactive figure-retrieval and evidence-judgment demo with a reproducible offline replay | [Live demo](https://k-wincox.github.io/paper-evidence/) |
-| **LabBuddy** | Local-first mobile companion for wet-lab protocols, timers, calculations, inventory, OCR notes, and experiment records | [GitHub](https://github.com/K-wincox/LabBuddy) · [Release v1.0.1](https://github.com/K-wincox/LabBuddy/releases/tag/v1.0.1) |
+### Paper Evidence · scientific evaluation
 
-## Research interests
+A compact biomedical evaluation pilot that separates **figure retrieval**, **source attribution**, **claim verification**, and **deterministic replay**.
 
-- Viral receptor discovery and host-range mechanisms
-- Multimodal protein representation, structure, and design
-- Scientific evaluation, evidence standards, and data quality
-- Human-in-the-loop research agents and reproducible tooling
+- **Scope:** 84 unique PMIDs → 30 papers → 24 caption-bearing papers → 122 figure units
+- **Benchmark:** 46 figure-location queries + 14 paired evidence-judgment items
+- **Signal:** BM25 improves top-1 figure retrieval from `28/46` to `38/46`; includes a 0–2 rubric, counterexamples, and a Python replay script
+- **Stack:** `Python` · `BM25` · `JavaScript` · `JSON / CSV`
+- **Links:** [Live demo](https://k-wincox.github.io/paper-evidence/) · [Source & replay](https://github.com/K-wincox/PaperEvidence)
 
-## How I work
+### LabBuddy · wet-lab software
 
-1. **Evidence before intuition.** A confident answer is not enough; the claim has to point to a source, a measurement, or a test.
-2. **Reproducible by default.** If a result matters, it gets a script, a manifest, a test, or a replay path.
-3. **Human review is a feature.** Good systems make uncertainty, authorization, and risky actions explicit rather than hiding them behind autonomy.
-4. **Small loop, real artifact.** I prefer a narrow workflow that actually runs over a broad architecture that only sounds complete.
+A local-first mobile companion for wet-lab researchers, built around the high-frequency moments at the bench: protocols, timers, calculations, inventory, notes, and experiment records.
+
+- **Workflow:** protocol library → scaled reagent amounts → bench schedule → parallel timers → experiment record → shareable result card
+- **Platforms:** native `SwiftUI` iOS prototype + `Flutter` Android client
+- **Engineering:** local-first data, JSON backup/restore, OCR-assisted protocol drafts, low-stock inventory warnings
+- **Release:** public `v1.0.1` with Android APK and iOS prototype package
+- **Links:** [GitHub](https://github.com/K-wincox/LabBuddy) · [Release v1.0.1](https://github.com/K-wincox/LabBuddy/releases/tag/v1.0.1)
+
+### BioWorkflowHub · research workflow infrastructure
+
+A registry-driven bioinformatics workflow hub built around reproducible contracts, validation, provenance, and AI-assisted execution.
+
+- **Workflows:** 7 `Snakemake` / `Python` pipelines — phylogenetic tree, pairwise alignment, multiple alignment, NCBI genome acquisition, RNA-seq alignment, prokaryotic genome annotation, and protein functional annotation
+- **Support:** 11 plotting templates, 9 validation cases, capability registry, versioned manifests, run logs, warnings, and deterministic checks
+- **Engineering:** input/config validation, immutable runs, failure records, toolchain readiness checks, and contract-based execution
+- **Stack:** `Python` · `Snakemake` · `YAML / JSON` · `pytest`
+- **Status:** private engineering build; public overview available on request
+
+## How I build with AI
+
+I use **Codex** as a daily implementation partner for code generation, refactoring, testing, and repository hygiene, and use **Claude** for planning convergence and review. Scientific claims, experimental context, and final judgment stay under human review.
+
+- **Small verifiable loops:** schema → deterministic checks → tests → clear review gate.
+- **Evidence before intuition:** preserve sources, status, and uncertainty; do not turn missing evidence into a negative label.
+- **AI as leverage, not authority:** use agents to accelerate implementation while keeping provenance and approval boundaries explicit.
+- **Tooling follows the task:** Python/R/PyTorch for analysis and modeling; SwiftUI/Flutter/Go/TypeScript when a research workflow needs an interface.
 
 ## Toolbox
 
@@ -51,14 +72,15 @@ Some research projects are kept private while they are in progress. The public d
 | --- | --- |
 | **Languages & ML** | `Python` · `R` · `PyTorch` · `PyTorch DDP` · `scikit-learn` · `Linux` · `Git` |
 | **Protein & structure** | `AlphaFold 3` · `ESMFold2` · `ProteinMPNN` · `RFdiffusion3` · `MMseqs2` · `Foldseek` · `PyRosetta` · `FoldX` · `PyMOL` · `PDB / UniProt` |
-| **Agents & workflows** | `Codex` · `MCP` · `Snakemake` · multi-agent task isolation · human-in-the-loop review · deterministic verifiers |
+| **Agents & workflows** | `Codex` · `Claude Code` · `MCP` · `Snakemake` · multi-agent task isolation · human-in-the-loop review · deterministic verifiers |
 | **Product engineering** | `TypeScript` · `SwiftUI` · `Flutter` · `Go` · `Next.js` · `PostgreSQL` · `SQLite` · `Cloudflare Workers` |
 
 ## Links
 
 - [Personal site](https://k-wincox.github.io/)
-- [Paper Evidence live demo](https://k-wincox.github.io/paper-evidence/)
+- [Paper Evidence · live demo](https://k-wincox.github.io/paper-evidence/)
+- [Paper Evidence · source and replay](https://github.com/K-wincox/PaperEvidence)
 - [LabBuddy · open source](https://github.com/K-wincox/LabBuddy)
 - [GitHub](https://github.com/K-wincox)
 
-> Only public-safe work is listed here. For a conversation about research directions or a private walkthrough, please reach out via my website.
+> Only public-safe tools, demos, and project summaries are listed here. Unpublished research remains private.
