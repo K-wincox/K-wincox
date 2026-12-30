@@ -62,6 +62,16 @@ A registry-driven bioinformatics workflow hub built around reproducible contract
 - **Overview:** [Public-safe architecture overview](https://github.com/K-wincox/BioWorkflowHub-Overview)
 - **Status:** full engineering source remains private while in progress
 
+## Interactive demos
+
+Public-safe front-end prototypes built with illustrative data only:
+
+- **Bio4Science Loop** — [Open demo](https://k-wincox.github.io/bio4science/) — raw observation → QC → workflow plan → evidence judgment → next experiment.
+- **MagicMirror** — [Open demo](https://k-wincox.github.io/magicmirror/) — AI-first wardrobe concept with scenarios, sample garments, explainable recommendations, and feedback.
+- **Kawen OS** — [Open demo](https://k-wincox.github.io/kawen/) — continuity-first personal AI OS concept: Daily Situation Board, agent work, decision queue, and night closeout.
+
+> These demos use synthetic examples only. They do not include personal photos, private memories, real wardrobes, or unpublished research data.
+
 ## How I build with AI
 
 I use **Codex** as a daily implementation partner for code generation, refactoring, testing, and repository hygiene, and use **Claude** for planning convergence and review. Scientific claims, experimental context, and final judgment stay under human review.
@@ -87,6 +97,9 @@ I use **Codex** as a daily implementation partner for code generation, refactori
 - [Paper Evidence · source and replay](https://github.com/K-wincox/PaperEvidence)
 - [LabBuddy · open source](https://github.com/K-wincox/LabBuddy)
 - [BioWorkflowHub · public overview](https://github.com/K-wincox/BioWorkflowHub-Overview)
+- [Bio4Science Loop · demo](https://k-wincox.github.io/bio4science/)
+- [MagicMirror · demo](https://k-wincox.github.io/magicmirror/)
+- [Kawen OS · demo](https://k-wincox.github.io/kawen/)
 - [GitHub](https://github.com/K-wincox)
 
 > Only public-safe tools, demos, and project summaries are listed here. Unpublished research remains private.
