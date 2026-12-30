@@ -37,6 +37,10 @@ A compact biomedical evaluation pilot that separates **figure retrieval**, **sou
 - **Stack:** `Python` · `BM25` · `JavaScript` · `JSON / CSV`
 - **Links:** [Live demo](https://k-wincox.github.io/paper-evidence/) · [Source & replay](https://github.com/K-wincox/PaperEvidence)
 
+<p align="center">
+  <a href="https://k-wincox.github.io/paper-evidence/"><img src="https://raw.githubusercontent.com/K-wincox/PaperEvidence/main/preview.png" alt="Paper Evidence interactive demo" width="760"></a>
+</p>
+
 ### LabBuddy · wet-lab software
 
 A local-first mobile companion for wet-lab researchers, built around the high-frequency moments at the bench: protocols, timers, calculations, inventory, notes, and experiment records.
@@ -55,7 +59,8 @@ A registry-driven bioinformatics workflow hub built around reproducible contract
 - **Support:** 11 plotting templates, 9 validation cases, capability registry, versioned manifests, run logs, warnings, and deterministic checks
 - **Engineering:** input/config validation, immutable runs, failure records, toolchain readiness checks, and contract-based execution
 - **Stack:** `Python` · `Snakemake` · `YAML / JSON` · `pytest`
-- **Status:** private engineering build; public overview available on request
+- **Overview:** [Public-safe architecture overview](https://github.com/K-wincox/BioWorkflowHub-Overview)
+- **Status:** full engineering source remains private while in progress
 
 ## How I build with AI
 
@@ -81,6 +86,7 @@ I use **Codex** as a daily implementation partner for code generation, refactori
 - [Paper Evidence · live demo](https://k-wincox.github.io/paper-evidence/)
 - [Paper Evidence · source and replay](https://github.com/K-wincox/PaperEvidence)
 - [LabBuddy · open source](https://github.com/K-wincox/LabBuddy)
+- [BioWorkflowHub · public overview](https://github.com/K-wincox/BioWorkflowHub-Overview)
 - [GitHub](https://github.com/K-wincox)
 
 > Only public-safe tools, demos, and project summaries are listed here. Unpublished research remains private.
